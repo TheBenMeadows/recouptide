@@ -1,0 +1,299 @@
+{
+  "network": "bsc testnet (97)",
+  "explorer": "https://testnet.bscscan.com",
+  "ledger": "0x433bfbf2d27859585adc3379025661615ff7574c",
+  "token": "0xbD875FBC6048461f703691793049Da082CeF9e78",
+  "catalogues": [
+    {
+      "id": 1,
+      "note": "worked example, closed"
+    },
+    {
+      "id": 2,
+      "note": "open: payments made, the writer's share unclaimed"
+    }
+  ],
+  "txs": [
+    {
+      "what": "gas to artist",
+      "from": "label",
+      "hash": "0x4e1d5c9c8710e9337948ba18dc529d582fa0fc62467249d7c93faa754cc64988"
+    },
+    {
+      "what": "gas to producer",
+      "from": "label",
+      "hash": "0x6c0ddd8ff4d2b7d687e0128748544a9820f28af03c26920d303277a053fa0ac0"
+    },
+    {
+      "what": "gas to writer",
+      "from": "label",
+      "hash": "0x1bd86ad49c91defe5e9d3175c6752e245ea17ad37d93847b69de26f19bc23e0c"
+    },
+    {
+      "what": "gas to payer",
+      "from": "label",
+      "hash": "0x9a6aa7a08a0f526aebc44642c0a8552f8a997bdc775fdcf89e06509ddf2f6a37"
+    },
+    {
+      "what": "deploy Recouptide",
+      "from": "label",
+      "hash": "0x9422e786bd7e79781a4a50f70913d376347786bfd9b70e3400e4b943809a60d7"
+    },
+    {
+      "what": "mint USDCMock to label",
+      "from": "label",
+      "hash": "0xde0b8ddeeffa0338b06857efcf9c3815e37ddf23f4f50778f9de4d101416d372"
+    },
+    {
+      "what": "approve wrapper (label)",
+      "from": "label",
+      "hash": "0xc1bef992dbca8d7b5a33411fa724dfc16208e10b7a07f41af4c8d96fbb6be366"
+    },
+    {
+      "what": "wrap into cUSDCMock (label)",
+      "from": "label",
+      "hash": "0x2c995abb5bd737085202228fb967f28f8be87cda3ed06b53fc7951199029d196"
+    },
+    {
+      "what": "setOperator ledger (label)",
+      "from": "label",
+      "hash": "0xb08ea5357c5b9a5320e5d2cb909e13cc2ab2a4182aa004d5aa85929d62dc2db4"
+    },
+    {
+      "what": "mint USDCMock to payer",
+      "from": "payer",
+      "hash": "0x61e111f61e1adeb446338aee9a8b9f2c3b66d26a16a982ac8be16693a64790a5"
+    },
+    {
+      "what": "approve wrapper (payer)",
+      "from": "payer",
+      "hash": "0xa64c7f18249b3331bf6af06c20c87804461660d594b479993264669c6dec22f2"
+    },
+    {
+      "what": "wrap into cUSDCMock (payer)",
+      "from": "payer",
+      "hash": "0xd8492ab9dff316cbbc197102eefff9d725da4bffa3885f2e475010885e101386"
+    },
+    {
+      "what": "setOperator ledger (payer)",
+      "from": "payer",
+      "hash": "0x24e5439f0002b52b7913c8c823e0424b782e03628fe57134d2803252ff0c1178"
+    },
+    {
+      "what": "register catalogue",
+      "from": "label",
+      "hash": "0x2411c096518a0c44ab516b738ad07fc53bf88e2bbbb1bd0c3f8e1d58d0c5ae12"
+    },
+    {
+      "what": "fund advance to artist",
+      "from": "label",
+      "hash": "0x7ee9cf3ec2e26cddf4611211872477ae91db0ea5493297bc8ce697d197ef417e"
+    },
+    {
+      "what": "confirm split table A (anyone may)",
+      "from": "payer",
+      "hash": "0xaf9fbcd2f385999b7cccc6c3631685511aaf5f921ca7ce1fb959c3d8bc7e3184"
+    },
+    {
+      "what": "payment 1",
+      "from": "payer",
+      "hash": "0x8c67fa6c1bc8c53f134cbc88faac9d6163cf864ae34d47022a7895ec541daaf9"
+    },
+    {
+      "what": "change split table to B",
+      "from": "label",
+      "hash": "0x194aa145ef26e8b211a92b1f1611789e550dff02e1a4297cab7e9756dc3497b8"
+    },
+    {
+      "what": "confirm split table B (anyone may)",
+      "from": "payer",
+      "hash": "0xa24747a7a4ad92ecba3ffe743d5f4a71eee5e34847acd254be83c1265a40988a"
+    },
+    {
+      "what": "payment 2",
+      "from": "payer",
+      "hash": "0x34ff1ce2e4c7af7c85e85adb574f057807db2374678d8f70c5775ca0ed49a256"
+    },
+    {
+      "what": "claim (artist)",
+      "from": "artist",
+      "hash": "0xd364dc47a4780ab9d7128452d46c7f3cbcf0d1749f2d8dae560babd591dac372"
+    },
+    {
+      "what": "claim (producer)",
+      "from": "producer",
+      "hash": "0x1ace178abec51cc85ffce278841b48cc5a1bf925c7e99d266592f6027167bd11"
+    },
+    {
+      "what": "claim (writer)",
+      "from": "writer",
+      "hash": "0x17b6ba75092b44a999ffa0e7a7887330725e003f602014b286ee7df0341246a3"
+    },
+    {
+      "what": "label withdraws recouped",
+      "from": "label",
+      "hash": "0xe062e6b9316037ce2b5f7f853f08ce3aeb57cd44328a35dab548c9a4ed972779"
+    },
+    {
+      "what": "close catalogue",
+      "from": "label",
+      "hash": "0x142e8e5d96849171e5c0edf17fd1d4dda9184076d5c64aad3c7049494ec5dbc3"
+    },
+    {
+      "what": "register catalogue 2",
+      "from": "label",
+      "hash": "0xb0516a22542d369da4d766e6869333f0442b5a573d749b8e4fab0f392003a10a"
+    },
+    {
+      "what": "fund advance (catalogue 2)",
+      "from": "label",
+      "hash": "0xe9aeef0c70b2cdc3fcd6bc36fa46815dd37a6af2b775446be41354283e61c1ab"
+    },
+    {
+      "what": "confirm catalogue 2 table 1 (anyone may)",
+      "from": "payer",
+      "hash": "0x1c6929198ffcb6d118970d8340f023de36d9e9dd7823584d27a7e95405f8e080"
+    },
+    {
+      "what": "payment 1 (catalogue 2)",
+      "from": "payer",
+      "hash": "0x11810f1bcd45f648011d825565ace7d8e7f7bf103e744ad26c39eca3b2def1d6"
+    },
+    {
+      "what": "catalogue 2 table change 1",
+      "from": "label",
+      "hash": "0xadddc91ffc461d05c878fd14123673511a27d591e5c78cf93e8347f203d89522"
+    },
+    {
+      "what": "confirm catalogue 2 table 2 (anyone may)",
+      "from": "payer",
+      "hash": "0x6e6bfcd0a92089f8688488cc4cdf445d46fd9b58c3a5df0fd8ac3bc64ddc7190"
+    },
+    {
+      "what": "payment 2 (catalogue 2)",
+      "from": "payer",
+      "hash": "0x2c8fe756ccc63cd12ee16bccf7a2155e89739954736fe1c06d73c6936f59c9af"
+    },
+    {
+      "what": "catalogue 2 table change 2",
+      "from": "label",
+      "hash": "0x69cfba1089e23c2119906cf1d558ef1a3541e72cc31a980554d0256991b2aac7"
+    },
+    {
+      "what": "confirm catalogue 2 table 3 (anyone may)",
+      "from": "payer",
+      "hash": "0x8bccd4ba3eb917085cf12373424ddc39eaa75e54d8ebd9e4e17d686a7cd5c766"
+    },
+    {
+      "what": "payment 3 (catalogue 2)",
+      "from": "payer",
+      "hash": "0x60752add38db382fe81b2109ac8625398a0207782b91c3be5ad48fa1661b3c64"
+    },
+    {
+      "what": "catalogue 2 table change 3",
+      "from": "label",
+      "hash": "0x000b05033ef03f75df4390e97c3858970183f2b71654c0e6e15f74cd7cc3b6bf"
+    },
+    {
+      "what": "confirm catalogue 2 table 4 (anyone may)",
+      "from": "payer",
+      "hash": "0xcee7e2a4377c4e66f31e2a500c402f031ffc3f5dd230e5de8c4810519226af1f"
+    },
+    {
+      "what": "payment 4 (catalogue 2)",
+      "from": "payer",
+      "hash": "0x468f40f37ce1ab3b4ef966e1719a353fe52c16bf12c2f1118e272edf386eb9fc"
+    },
+    {
+      "what": "catalogue 2 table change 4",
+      "from": "label",
+      "hash": "0x18ca092530f4c4a4791520d1235c7b9aedbcf09dc2eff7ab936103d93c945c96"
+    },
+    {
+      "what": "confirm catalogue 2 table 5 (anyone may)",
+      "from": "payer",
+      "hash": "0xadafbde765c7893384e3a87021320fa3b35a1a815ff7f5553c13dd04a16a7af6"
+    },
+    {
+      "what": "payment 5 (catalogue 2)",
+      "from": "payer",
+      "hash": "0x295e9c6f921313b8b8f2cda557d088df04a1e7adc13a32ee56c74b80dc33fa8a"
+    },
+    {
+      "what": "catalogue 2 table change 5",
+      "from": "label",
+      "hash": "0xf41dc1f270f1caafab8a35e97e349db9545582617e91359ccff961aae7131b9c"
+    },
+    {
+      "what": "confirm catalogue 2 table 6 (anyone may)",
+      "from": "payer",
+      "hash": "0xeeca0d1a37817302cc37579ffd02027b0aaa7f1b67fbd65b4b6a531741b583bf"
+    },
+    {
+      "what": "payment 6 (catalogue 2)",
+      "from": "payer",
+      "hash": "0x879e3919e01456c94c23a3e3b580a1db8c89a35b39563f87af9009798f7c36d6"
+    },
+    {
+      "what": "catalogue 2 table change 6",
+      "from": "label",
+      "hash": "0x9cf941f1a03832c04853b6109bcd56303d15a12f2fd3d824603210298b804887"
+    },
+    {
+      "what": "confirm catalogue 2 table 7 (anyone may)",
+      "from": "payer",
+      "hash": "0x214660d4ebff93a88164a8d2f6de58dcb6667a5ed703f6649da32e5545105237"
+    },
+    {
+      "what": "payment 7 (catalogue 2)",
+      "from": "payer",
+      "hash": "0xab4c0f419d210a4c60f8f5d776c4e362170ff2fd167462aca9505b8f2d94503f"
+    },
+    {
+      "what": "catalogue 2 table change 7",
+      "from": "label",
+      "hash": "0x0c9b296c3e918466bf8c5675dccf90788d053ef431102c82b3d5a9a9ac2c3e4a"
+    },
+    {
+      "what": "confirm catalogue 2 table 8 (anyone may)",
+      "from": "payer",
+      "hash": "0x02c28ab9f60bbe162344a4769fd00b793b3f4cbc398de6d4bcd7e60c484a4acd"
+    },
+    {
+      "what": "payment 8 (catalogue 2)",
+      "from": "payer",
+      "hash": "0xe6bd8375326319114c681115d52d973dc14944fa0266cbc69ccf40ade65074ac"
+    },
+    {
+      "what": "catalogue 2 table change 8",
+      "from": "label",
+      "hash": "0x5fa7a8b94b1b3d2e528a60be5e415979e945319d9b37349e5b0cbf54c00f3214"
+    },
+    {
+      "what": "confirm catalogue 2 table 9 (anyone may)",
+      "from": "payer",
+      "hash": "0x11cb59089285d1744f444d84080c873e72ab34318979d5389284cdb25c8c3c0d"
+    },
+    {
+      "what": "payment 9 (catalogue 2)",
+      "from": "payer",
+      "hash": "0xd1e84af99b122f32f148c7a3532250c8e4fbafb62568e46fce0506111b3669b2"
+    },
+    {
+      "what": "claim, catalogue 2 (artist: 8 tables folded, recoupment, in one call)",
+      "from": "artist",
+      "hash": "0x95108504aa470975880de46163053823dba8e35e154734a42ed1b3410a544a09"
+    },
+    {
+      "what": "claim, catalogue 2 (producer)",
+      "from": "producer",
+      "hash": "0x9a98364e38fe5beda0d8d58bbd6be828f937108d5be63e8444b396f59b9680aa"
+    },
+    {
+      "what": "refresh, catalogue 2 (writer: left unclaimed)",
+      "from": "writer",
+      "hash": "0x801d8a8c685801725be522c8fdfb476d0c95f6123cf185d53d82cf819b7b4a51"
+    }
+  ],
+  "results": "deploy/bsc-testnet.json"
+}

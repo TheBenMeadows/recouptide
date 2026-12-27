@@ -1,0 +1,10 @@
+out/
+cache/
+dependencies/
+lib/
+node_modules/
+broadcast/
+.env
+*.key
+keys/
+deploy/secrets/

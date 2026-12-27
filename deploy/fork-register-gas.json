@@ -1,0 +1,32 @@
+{
+  "network": "anvil fork of bsc testnet",
+  "txGasCap": "16777216",
+  "started": "2026-12-27T05:28:36.624Z",
+  "runs": [
+    {
+      "payees": 3,
+      "status": "success",
+      "gasUsed": "1598073",
+      "shareOfCap": 9.5
+    },
+    {
+      "payees": 16,
+      "status": "success",
+      "gasUsed": "4624256",
+      "shareOfCap": 27.5
+    },
+    {
+      "payees": 32,
+      "status": "success",
+      "gasUsed": "8606681",
+      "shareOfCap": 51.2
+    },
+    {
+      "payees": 40,
+      "status": "success",
+      "gasUsed": "10699400",
+      "shareOfCap": 63.7
+    }
+  ],
+  "ledger": "0x6abcfd12d2374626b1f66ef90fcd12c7fa5234e5"
+}

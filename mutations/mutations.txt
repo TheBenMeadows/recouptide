@@ -1,0 +1,179 @@
+# One planted bug per block: a "## name: why" line, a "FIND:" line and a "REPLACE:" line (one line each).
+# The FIND text must occur exactly once in src/Recouptide.sol. scripts/mutate.mjs applies each block
+# alone, runs the test suite, and expects at least one test to fail.
+
+## wrong-min: recoupment capped by what is left after the last settlement instead of the whole advance
+FIND:            euint64 rec = FHE.min(cut, c.advance);
+REPLACE:            euint64 rec = FHE.min(cut, c.remaining);
+
+## recoup-after-clear: no cap at all, so recoupment continues after the advance is cleared
+FIND:            euint64 rec = FHE.min(cut, c.advance);
+REPLACE:            euint64 rec = cut;
+
+## split-sum-bypassed: only the rate is checked
+FIND:        ebool ok = FHE.and(FHE.eq(_sumTree(terms), uint32(BPS)), FHE.le(c.rate, uint64(BPS)));
+REPLACE:        ebool ok = FHE.le(c.rate, uint64(BPS)); _sumTree(terms);
+
+## split-sum-16-bit: the sum is compared in 16 bits, so it can wrap around to 10,000
+FIND:        ebool ok = FHE.and(FHE.eq(_sumTree(terms), uint32(BPS)), FHE.le(c.rate, uint64(BPS)));
+REPLACE:        ebool ok = FHE.and(FHE.eq(FHE.asEuint16(_sumTree(terms)), uint16(BPS)), FHE.le(c.rate, uint64(BPS)));
+
+## access-wrong-address: a payee's split is readable by the artist instead of the payee
+FIND:            FHE.allow(s, p);
+REPLACE:            FHE.allow(s, c.artist);
+
+## access-remaining-to-outsider: the remaining advance is no longer shared with the artist but with the payer
+FIND:        _keep(c.remaining, c.label, c.artist);
+REPLACE:        _keep(c.remaining, c.label, msg.sender);
+
+## dust-lost: the rounding remainder is thrown away at each split
+FIND:        c.pendingNet = FHE.sub(c.pendingNet, FHE.mul(q, uint64(BPS)));
+REPLACE:        c.pendingNet = FHE.asEuint64(0);
+
+## double-claim: what was paid out is not recorded
+FIND:        q.credited = FHE.add(paid, sent);
+REPLACE:        q.credited = paid;
+
+## payee-added-without-recheck: a changed split table takes effect without its check
+FIND:        _newTable(id, c, newPayees, splits, proof);
+REPLACE:        _newTable(id, c, newPayees, splits, proof); c.status = Status.Active; _wasActive[id][c.version] = true;
+
+## claim-before-distribution: claim pays from units that do not yet include the latest payment
+FIND:        _sync(c); // split payments received since the last claim
+REPLACE:
+
+## check-not-verified: the check result is accepted without the KMS signature
+FIND:        FHE.checkSignatures(handles, abi.encode(valid), decryptionProof);
+REPLACE:        handles;
+
+## label-double-withdraw: the label's withdrawals are not recorded
+FIND:        c.labelPaid = FHE.add(c.labelPaid, sent);
+REPLACE:        c.labelPaid = c.labelPaid;
+
+## old-table-not-settled: a table change forgets what payees earned under the old table
+FIND:                s = FHE.add(_orZero(s), FHE.mul(_split[id][w][who], du));
+REPLACE:                s = _orZero(s); du;
+
+## close-skips-sync: close hands payments nobody has claimed yet to the label as "remainder"
+FIND:        if (c.status == Status.Closed || c.status == Status.None) revert BadStatus(c.status);
+REPLACE:        if (c.status == Status.Closed || c.status == Status.None) revert BadStatus(c.status); c.dirty = false;
+
+## last-claim-to-label: the label can decrypt each payee's last payout
+FIND:        _keep(sent, msg.sender, address(0));
+REPLACE:        _keep(sent, msg.sender, c.label);
+
+## update-skips-sync: a table change credits payments made under the old table at the new splits
+FIND:        _sync(c); // payments so far belong to the old table
+REPLACE:
+
+## rate-check-dropped: a recoupment rate above 100% passes the check
+FIND:        ebool ok = FHE.and(FHE.eq(_sumTree(terms), uint32(BPS)), FHE.le(c.rate, uint64(BPS)));
+REPLACE:        ebool ok = FHE.eq(_sumTree(terms), uint32(BPS));
+
+## credit-requested-not-moved: a payment is credited at the requested amount even when the transfer moved zero
+FIND:        euint64 inflow = token.confidentialTransferFrom(msg.sender, address(this), a);
+REPLACE:        token.confidentialTransferFrom(msg.sender, address(this), a); euint64 inflow = a;
+
+## fold-unbounded: a claim folds every finished table at once and outgrows the caps
+FIND:        _fold(id, c, q, who, MAX_FOLD);
+REPLACE:        _fold(id, c, q, who, type(uint32).max);
+
+## cursor-not-advanced: folded tables are folded again on the next call
+FIND:        q.seen = w;
+REPLACE:        q.seen = q.seen;
+
+## settle-ignores-limit: settle folds more than the caller asked for
+FIND:        _fold(id, _cat[id], q, who, maxVersions < MAX_FOLD ? maxVersions : MAX_FOLD);
+REPLACE:        _fold(id, _cat[id], q, who, MAX_FOLD);
+
+## cancel-restores-pending: a cancelled check puts the unchecked table into effect
+FIND:            _split[id][v][p] = _split[id][last][p]; // same handle, already readable by its payee
+REPLACE:            _split[id][v][p] = _split[id][cancelled][p];
+
+## cancel-without-timeout: anyone can cancel a check the moment it starts
+FIND:            if (block.timestamp < uint256(c.checkStarted) + CHECK_TIMEOUT) revert CheckNotTimedOut();
+REPLACE:
+
+## resubmit-without-timeout: the label can replace a pending table at once
+FIND:            if (block.timestamp < c.checkStarted + CHECK_TIMEOUT) revert CheckNotTimedOut();
+REPLACE:
+
+## cancel-keeps-new-payees: payees added by a cancelled table stay
+FIND:        _dropPendingPayees(id, c); // the cancelled table's new payees
+REPLACE:
+
+## two-payees-allowed: the minimum of three payees is not enforced
+FIND:        if (n < MIN_PAYEES || n > MAX_PAYEES || splits.length != n) revert BadPayees();
+REPLACE:        if (n == 0 || n > MAX_PAYEES || splits.length != n) revert BadPayees();
+
+## label-reads-splits: the label is again allowed to decrypt every split
+FIND:            FHE.allow(s, p);
+REPLACE:            FHE.allow(s, p); FHE.allow(s, c.label);
+
+## recoup-before-funding: the artist's earnings from before the advance existed are recouped too
+FIND:            euint64 since = FHE.min(FHE.sub(e, c.artistAtFunding), RECOUP_BOUND);
+REPLACE:            euint64 since = FHE.min(e, RECOUP_BOUND);
+
+## rate-not-scaled: the rate in basis points is applied without dividing by 10,000
+FIND:            euint64 cut = FHE.div(FHE.mul(since, c.rate), uint64(BPS));
+REPLACE:            euint64 cut = FHE.mul(since, c.rate);
+
+## update-not-label-only: anyone may replace the split table (review)
+FIND:    ) external onlyLabel(id) {
+REPLACE:    ) external {
+
+## intermediate-grant: the artist is allowed to decrypt an intermediate value no view returns (review)
+FIND:            euint64 rec = FHE.min(cut, c.advance);
+REPLACE:            euint64 rec = FHE.min(cut, c.advance); FHE.allowThis(cut); FHE.allow(cut, msg.sender);
+
+## claim-credits-owed: a claim records what was owed, not what the token moved (review)
+FIND:        q.credited = FHE.add(paid, sent);
+REPLACE:        q.credited = FHE.add(paid, owed);
+
+## cancel-while-active: cancelCheck works when no check is pending, reopening closed catalogues (review)
+FIND:        } else if (c.status != Status.Rejected) {
+REPLACE:        } else if (c.status == Status.None) {
+
+## zero-split-allowed: a 0% split passes the check, so three payees can hide a two-payee table
+FIND:        ok = FHE.and(ok, _allTree(nonZero));
+REPLACE:        _allTree(nonZero);
+
+## rejected-keeps-payees: payees added by a rejected table stay after the label resubmits
+FIND:            _dropPendingPayees(id, c); // the rejected table's new payees
+REPLACE:
+
+## artist-may-be-label: the label may name itself the artist and recoup a self-paid advance
+FIND:        if (artist == address(0) || artist == msg.sender) revert BadPayees();
+REPLACE:        if (artist == address(0)) revert BadPayees();
+
+## artist-not-required: the artist need not be a payee
+FIND:        if (!_payee[id][c.artist].exists) revert BadPayees();
+REPLACE:
+
+## cancel-by-anyone: anyone may cancel a pending check after the timeout and race its confirmation
+FIND:    function cancelCheck(uint256 id) external onlyLabel(id) {
+REPLACE:    function cancelCheck(uint256 id) external {
+
+## fund-blocked-by-payments: any payment, even a zero one from a stranger, blocks the advance for good
+FIND:        if (c.funded) revert AlreadyFunded();
+REPLACE:        if (c.funded || c.payments != 0) revert AlreadyFunded();
+
+## fund-without-settled-artist: the advance is funded against a partial artist total
+FIND:        if (q.seen != c.version) revert ArtistNotSettled();
+REPLACE:
+
+## cancel-keeps-stale-bit: after a cancel the check bit of the cancelled table is still shown
+FIND:        c.validity = _validityAt[id][last];
+REPLACE:
+
+## recoup-bound-dropped: the artist's earnings are multiplied by the rate in 64 bits without the clamp, so a large catalogue wraps
+FIND:            euint64 since = FHE.min(FHE.sub(e, c.artistAtFunding), RECOUP_BOUND);
+REPLACE:            euint64 since = FHE.sub(e, c.artistAtFunding);
+
+## cancel-restores-first: only the first table that passes is remembered, so a cancel brings back the oldest valid table (review)
+FIND:            c.lastActive = c.version;
+REPLACE:            if (c.lastActive == 0) c.lastActive = c.version;
+
+## stuck-keeps-payees: replacing a timed-out pending table keeps the payees it added (review)
+FIND:            _dropPendingPayees(id, c); // the stuck table's new payees
+REPLACE:

@@ -1,0 +1,930 @@
+{
+  "network": "bsc testnet (97)",
+  "started": "2026-12-27T05:38:24.259Z",
+  "txs": [
+    {
+      "what": "gas to artist",
+      "from": "label",
+      "hash": "0x4e1d5c9c8710e9337948ba18dc529d582fa0fc62467249d7c93faa754cc64988",
+      "status": "success",
+      "gasUsed": "21000",
+      "gasPriceWei": "100000000",
+      "block": "150863896"
+    },
+    {
+      "what": "gas to producer",
+      "from": "label",
+      "hash": "0x6c0ddd8ff4d2b7d687e0128748544a9820f28af03c26920d303277a053fa0ac0",
+      "status": "success",
+      "gasUsed": "21000",
+      "gasPriceWei": "100000000",
+      "block": "150863907"
+    },
+    {
+      "what": "gas to writer",
+      "from": "label",
+      "hash": "0x1bd86ad49c91defe5e9d3175c6752e245ea17ad37d93847b69de26f19bc23e0c",
+      "status": "success",
+      "gasUsed": "21000",
+      "gasPriceWei": "100000000",
+      "block": "150863919"
+    },
+    {
+      "what": "gas to payer",
+      "from": "label",
+      "hash": "0x9a6aa7a08a0f526aebc44642c0a8552f8a997bdc775fdcf89e06509ddf2f6a37",
+      "status": "success",
+      "gasUsed": "21000",
+      "gasPriceWei": "100000000",
+      "block": "150863929"
+    },
+    {
+      "what": "deploy Recouptide",
+      "from": "label",
+      "hash": "0x9422e786bd7e79781a4a50f70913d376347786bfd9b70e3400e4b943809a60d7",
+      "status": "success",
+      "gasUsed": "3514371",
+      "gasPriceWei": "100000000",
+      "block": "150863940"
+    },
+    {
+      "what": "mint USDCMock to label",
+      "from": "label",
+      "hash": "0xde0b8ddeeffa0338b06857efcf9c3815e37ddf23f4f50778f9de4d101416d372",
+      "status": "success",
+      "gasUsed": "52587",
+      "gasPriceWei": "100000000",
+      "block": "150863952"
+    },
+    {
+      "what": "approve wrapper (label)",
+      "from": "label",
+      "hash": "0xc1bef992dbca8d7b5a33411fa724dfc16208e10b7a07f41af4c8d96fbb6be366",
+      "status": "success",
+      "gasUsed": "46904",
+      "gasPriceWei": "100000000",
+      "block": "150863961"
+    },
+    {
+      "what": "wrap into cUSDCMock (label)",
+      "from": "label",
+      "hash": "0x2c995abb5bd737085202228fb967f28f8be87cda3ed06b53fc7951199029d196",
+      "status": "success",
+      "gasUsed": "349572",
+      "gasPriceWei": "100000000",
+      "block": "150863972"
+    },
+    {
+      "what": "setOperator ledger (label)",
+      "from": "label",
+      "hash": "0xb08ea5357c5b9a5320e5d2cb909e13cc2ab2a4182aa004d5aa85929d62dc2db4",
+      "status": "success",
+      "gasUsed": "51210",
+      "gasPriceWei": "100000000",
+      "block": "150863982"
+    },
+    {
+      "what": "mint USDCMock to payer",
+      "from": "payer",
+      "hash": "0x61e111f61e1adeb446338aee9a8b9f2c3b66d26a16a982ac8be16693a64790a5",
+      "status": "success",
+      "gasUsed": "52587",
+      "gasPriceWei": "100000000",
+      "block": "150863994"
+    },
+    {
+      "what": "approve wrapper (payer)",
+      "from": "payer",
+      "hash": "0xa64c7f18249b3331bf6af06c20c87804461660d594b479993264669c6dec22f2",
+      "status": "success",
+      "gasUsed": "46904",
+      "gasPriceWei": "100000000",
+      "block": "150864003"
+    },
+    {
+      "what": "wrap into cUSDCMock (payer)",
+      "from": "payer",
+      "hash": "0xd8492ab9dff316cbbc197102eefff9d725da4bffa3885f2e475010885e101386",
+      "status": "success",
+      "gasUsed": "349572",
+      "gasPriceWei": "100000000",
+      "block": "150864014"
+    },
+    {
+      "what": "setOperator ledger (payer)",
+      "from": "payer",
+      "hash": "0x24e5439f0002b52b7913c8c823e0424b782e03628fe57134d2803252ff0c1178",
+      "status": "success",
+      "gasUsed": "51210",
+      "gasPriceWei": "100000000",
+      "block": "150864024"
+    },
+    {
+      "what": "register catalogue",
+      "from": "label",
+      "hash": "0x2411c096518a0c44ab516b738ad07fc53bf88e2bbbb1bd0c3f8e1d58d0c5ae12",
+      "status": "success",
+      "gasUsed": "1598073",
+      "gasPriceWei": "100000000",
+      "block": "150864071"
+    },
+    {
+      "what": "fund advance to artist",
+      "from": "label",
+      "hash": "0x7ee9cf3ec2e26cddf4611211872477ae91db0ea5493297bc8ce697d197ef417e",
+      "status": "success",
+      "gasUsed": "693236",
+      "gasPriceWei": "100000000",
+      "block": "150864101"
+    },
+    {
+      "what": "confirm split table A (anyone may)",
+      "from": "payer",
+      "hash": "0xaf9fbcd2f385999b7cccc6c3631685511aaf5f921ca7ce1fb959c3d8bc7e3184",
+      "status": "success",
+      "gasUsed": "408450",
+      "gasPriceWei": "100000000",
+      "block": "150864120"
+    },
+    {
+      "what": "payment 1",
+      "from": "payer",
+      "hash": "0x8c67fa6c1bc8c53f134cbc88faac9d6163cf864ae34d47022a7895ec541daaf9",
+      "status": "success",
+      "gasUsed": "735707",
+      "gasPriceWei": "100000000",
+      "block": "150864151"
+    },
+    {
+      "what": "change split table to B",
+      "from": "label",
+      "hash": "0x194aa145ef26e8b211a92b1f1611789e550dff02e1a4297cab7e9756dc3497b8",
+      "status": "success",
+      "gasUsed": "1086317",
+      "gasPriceWei": "100000000",
+      "block": "150864180"
+    },
+    {
+      "what": "confirm split table B (anyone may)",
+      "from": "payer",
+      "hash": "0xa24747a7a4ad92ecba3ffe743d5f4a71eee5e34847acd254be83c1265a40988a",
+      "status": "success",
+      "gasUsed": "408426",
+      "gasPriceWei": "100000000",
+      "block": "150864209"
+    },
+    {
+      "what": "payment 2",
+      "from": "payer",
+      "hash": "0x34ff1ce2e4c7af7c85e85adb574f057807db2374678d8f70c5775ca0ed49a256",
+      "status": "success",
+      "gasUsed": "756106",
+      "gasPriceWei": "100000000",
+      "block": "150864240"
+    },
+    {
+      "what": "claim (artist)",
+      "from": "artist",
+      "hash": "0xd364dc47a4780ab9d7128452d46c7f3cbcf0d1749f2d8dae560babd591dac372",
+      "status": "success",
+      "gasUsed": "1330313",
+      "gasPriceWei": "100000000",
+      "block": "150864251"
+    },
+    {
+      "what": "claim (producer)",
+      "from": "producer",
+      "hash": "0x1ace178abec51cc85ffce278841b48cc5a1bf925c7e99d266592f6027167bd11",
+      "status": "success",
+      "gasUsed": "856281",
+      "gasPriceWei": "100000000",
+      "block": "150864264"
+    },
+    {
+      "what": "claim (writer)",
+      "from": "writer",
+      "hash": "0x17b6ba75092b44a999ffa0e7a7887330725e003f602014b286ee7df0341246a3",
+      "status": "success",
+      "gasUsed": "856281",
+      "gasPriceWei": "100000000",
+      "block": "150864273"
+    },
+    {
+      "what": "label withdraws recouped",
+      "from": "label",
+      "hash": "0xe062e6b9316037ce2b5f7f853f08ce3aeb57cd44328a35dab548c9a4ed972779",
+      "status": "success",
+      "gasUsed": "973860",
+      "gasPriceWei": "100000000",
+      "block": "150864283"
+    },
+    {
+      "what": "close catalogue",
+      "from": "label",
+      "hash": "0x142e8e5d96849171e5c0edf17fd1d4dda9184076d5c64aad3c7049494ec5dbc3",
+      "status": "success",
+      "gasUsed": "230803",
+      "gasPriceWei": "100000000",
+      "block": "150864293"
+    },
+    {
+      "what": "register catalogue 2",
+      "from": "label",
+      "hash": "0xb0516a22542d369da4d766e6869333f0442b5a573d749b8e4fab0f392003a10a",
+      "status": "success",
+      "gasUsed": "1580961",
+      "gasPriceWei": "100000000",
+      "block": "150864324"
+    },
+    {
+      "what": "fund advance (catalogue 2)",
+      "from": "label",
+      "hash": "0xe9aeef0c70b2cdc3fcd6bc36fa46815dd37a6af2b775446be41354283e61c1ab",
+      "status": "success",
+      "gasUsed": "693224",
+      "gasPriceWei": "100000000",
+      "block": "150864356"
+    },
+    {
+      "what": "confirm catalogue 2 table 1 (anyone may)",
+      "from": "payer",
+      "hash": "0x1c6929198ffcb6d118970d8340f023de36d9e9dd7823584d27a7e95405f8e080",
+      "status": "success",
+      "gasUsed": "408450",
+      "gasPriceWei": "100000000",
+      "block": "150864373"
+    },
+    {
+      "what": "payment 1 (catalogue 2)",
+      "from": "payer",
+      "hash": "0x11810f1bcd45f648011d825565ace7d8e7f7bf103e744ad26c39eca3b2def1d6",
+      "status": "success",
+      "gasUsed": "710290",
+      "gasPriceWei": "100000000",
+      "block": "150864408"
+    },
+    {
+      "what": "catalogue 2 table change 1",
+      "from": "label",
+      "hash": "0xadddc91ffc461d05c878fd14123673511a27d591e5c78cf93e8347f203d89522",
+      "status": "success",
+      "gasUsed": "1086305",
+      "gasPriceWei": "100000000",
+      "block": "150864433"
+    },
+    {
+      "what": "confirm catalogue 2 table 2 (anyone may)",
+      "from": "payer",
+      "hash": "0x6e6bfcd0a92089f8688488cc4cdf445d46fd9b58c3a5df0fd8ac3bc64ddc7190",
+      "status": "success",
+      "gasUsed": "408414",
+      "gasPriceWei": "100000000",
+      "block": "150864462"
+    },
+    {
+      "what": "payment 2 (catalogue 2)",
+      "from": "payer",
+      "hash": "0x2c8fe756ccc63cd12ee16bccf7a2155e89739954736fe1c06d73c6936f59c9af",
+      "status": "success",
+      "gasUsed": "756094",
+      "gasPriceWei": "100000000",
+      "block": "150864492"
+    },
+    {
+      "what": "catalogue 2 table change 2",
+      "from": "label",
+      "hash": "0x69cfba1089e23c2119906cf1d558ef1a3541e72cc31a980554d0256991b2aac7",
+      "status": "success",
+      "gasUsed": "1086305",
+      "gasPriceWei": "100000000",
+      "block": "150864521"
+    },
+    {
+      "what": "confirm catalogue 2 table 3 (anyone may)",
+      "from": "payer",
+      "hash": "0x8bccd4ba3eb917085cf12373424ddc39eaa75e54d8ebd9e4e17d686a7cd5c766",
+      "status": "success",
+      "gasUsed": "408450",
+      "gasPriceWei": "100000000",
+      "block": "150864552"
+    },
+    {
+      "what": "payment 3 (catalogue 2)",
+      "from": "payer",
+      "hash": "0x60752add38db382fe81b2109ac8625398a0207782b91c3be5ad48fa1661b3c64",
+      "status": "success",
+      "gasUsed": "756106",
+      "gasPriceWei": "100000000",
+      "block": "150864582"
+    },
+    {
+      "what": "catalogue 2 table change 3",
+      "from": "label",
+      "hash": "0x000b05033ef03f75df4390e97c3858970183f2b71654c0e6e15f74cd7cc3b6bf",
+      "status": "success",
+      "gasUsed": "1086281",
+      "gasPriceWei": "100000000",
+      "block": "150864614"
+    },
+    {
+      "what": "confirm catalogue 2 table 4 (anyone may)",
+      "from": "payer",
+      "hash": "0xcee7e2a4377c4e66f31e2a500c402f031ffc3f5dd230e5de8c4810519226af1f",
+      "status": "success",
+      "gasUsed": "408450",
+      "gasPriceWei": "100000000",
+      "block": "150864645"
+    },
+    {
+      "what": "payment 4 (catalogue 2)",
+      "from": "payer",
+      "hash": "0x468f40f37ce1ab3b4ef966e1719a353fe52c16bf12c2f1118e272edf386eb9fc",
+      "status": "success",
+      "gasUsed": "756106",
+      "gasPriceWei": "100000000",
+      "block": "150864674"
+    },
+    {
+      "what": "catalogue 2 table change 4",
+      "from": "label",
+      "hash": "0x18ca092530f4c4a4791520d1235c7b9aedbcf09dc2eff7ab936103d93c945c96",
+      "status": "success",
+      "gasUsed": "1086329",
+      "gasPriceWei": "100000000",
+      "block": "150864704"
+    },
+    {
+      "what": "confirm catalogue 2 table 5 (anyone may)",
+      "from": "payer",
+      "hash": "0xadafbde765c7893384e3a87021320fa3b35a1a815ff7f5553c13dd04a16a7af6",
+      "status": "success",
+      "gasUsed": "408450",
+      "gasPriceWei": "100000000",
+      "block": "150864732"
+    },
+    {
+      "what": "payment 5 (catalogue 2)",
+      "from": "payer",
+      "hash": "0x295e9c6f921313b8b8f2cda557d088df04a1e7adc13a32ee56c74b80dc33fa8a",
+      "status": "success",
+      "gasUsed": "756106",
+      "gasPriceWei": "100000000",
+      "block": "150864768"
+    },
+    {
+      "what": "catalogue 2 table change 5",
+      "from": "label",
+      "hash": "0xf41dc1f270f1caafab8a35e97e349db9545582617e91359ccff961aae7131b9c",
+      "status": "success",
+      "gasUsed": "1086317",
+      "gasPriceWei": "100000000",
+      "block": "150864795"
+    },
+    {
+      "what": "confirm catalogue 2 table 6 (anyone may)",
+      "from": "payer",
+      "hash": "0xeeca0d1a37817302cc37579ffd02027b0aaa7f1b67fbd65b4b6a531741b583bf",
+      "status": "success",
+      "gasUsed": "408438",
+      "gasPriceWei": "100000000",
+      "block": "150864822"
+    },
+    {
+      "what": "payment 6 (catalogue 2)",
+      "from": "payer",
+      "hash": "0x879e3919e01456c94c23a3e3b580a1db8c89a35b39563f87af9009798f7c36d6",
+      "status": "success",
+      "gasUsed": "756106",
+      "gasPriceWei": "100000000",
+      "block": "150864853"
+    },
+    {
+      "what": "catalogue 2 table change 6",
+      "from": "label",
+      "hash": "0x9cf941f1a03832c04853b6109bcd56303d15a12f2fd3d824603210298b804887",
+      "status": "success",
+      "gasUsed": "1086305",
+      "gasPriceWei": "100000000",
+      "block": "150864885"
+    },
+    {
+      "what": "confirm catalogue 2 table 7 (anyone may)",
+      "from": "payer",
+      "hash": "0x214660d4ebff93a88164a8d2f6de58dcb6667a5ed703f6649da32e5545105237",
+      "status": "success",
+      "gasUsed": "408438",
+      "gasPriceWei": "100000000",
+      "block": "150864919"
+    },
+    {
+      "what": "payment 7 (catalogue 2)",
+      "from": "payer",
+      "hash": "0xab4c0f419d210a4c60f8f5d776c4e362170ff2fd167462aca9505b8f2d94503f",
+      "status": "success",
+      "gasUsed": "756082",
+      "gasPriceWei": "100000000",
+      "block": "150864949"
+    },
+    {
+      "what": "catalogue 2 table change 7",
+      "from": "label",
+      "hash": "0x0c9b296c3e918466bf8c5675dccf90788d053ef431102c82b3d5a9a9ac2c3e4a",
+      "status": "success",
+      "gasUsed": "1086329",
+      "gasPriceWei": "100000000",
+      "block": "150864984"
+    },
+    {
+      "what": "confirm catalogue 2 table 8 (anyone may)",
+      "from": "payer",
+      "hash": "0x02c28ab9f60bbe162344a4769fd00b793b3f4cbc398de6d4bcd7e60c484a4acd",
+      "status": "success",
+      "gasUsed": "408462",
+      "gasPriceWei": "100000000",
+      "block": "150865012"
+    },
+    {
+      "what": "payment 8 (catalogue 2)",
+      "from": "payer",
+      "hash": "0xe6bd8375326319114c681115d52d973dc14944fa0266cbc69ccf40ade65074ac",
+      "status": "success",
+      "gasUsed": "756094",
+      "gasPriceWei": "100000000",
+      "block": "150865041"
+    },
+    {
+      "what": "catalogue 2 table change 8",
+      "from": "label",
+      "hash": "0x5fa7a8b94b1b3d2e528a60be5e415979e945319d9b37349e5b0cbf54c00f3214",
+      "status": "success",
+      "gasUsed": "1086317",
+      "gasPriceWei": "100000000",
+      "block": "150865072"
+    },
+    {
+      "what": "confirm catalogue 2 table 9 (anyone may)",
+      "from": "payer",
+      "hash": "0x11cb59089285d1744f444d84080c873e72ab34318979d5389284cdb25c8c3c0d",
+      "status": "success",
+      "gasUsed": "408426",
+      "gasPriceWei": "100000000",
+      "block": "150865101"
+    },
+    {
+      "what": "payment 9 (catalogue 2)",
+      "from": "payer",
+      "hash": "0xd1e84af99b122f32f148c7a3532250c8e4fbafb62568e46fce0506111b3669b2",
+      "status": "success",
+      "gasUsed": "756094",
+      "gasPriceWei": "100000000",
+      "block": "150865133"
+    },
+    {
+      "what": "claim, catalogue 2 (artist: 8 tables folded, recoupment, in one call)",
+      "from": "artist",
+      "hash": "0x95108504aa470975880de46163053823dba8e35e154734a42ed1b3410a544a09",
+      "status": "success",
+      "gasUsed": "1875762",
+      "gasPriceWei": "100000000",
+      "block": "150865144"
+    },
+    {
+      "what": "claim, catalogue 2 (producer)",
+      "from": "producer",
+      "hash": "0x9a98364e38fe5beda0d8d58bbd6be828f937108d5be63e8444b396f59b9680aa",
+      "status": "success",
+      "gasUsed": "1401739",
+      "gasPriceWei": "100000000",
+      "block": "150865155"
+    },
+    {
+      "what": "refresh, catalogue 2 (writer: left unclaimed)",
+      "from": "writer",
+      "hash": "0x801d8a8c685801725be522c8fdfb476d0c95f6123cf185d53d82cf819b7b4a51",
+      "status": "success",
+      "gasUsed": "913063",
+      "gasPriceWei": "100000000",
+      "block": "150865165"
+    }
+  ],
+  "parties": {
+    "label": "0x67eA80cDB82e6d370E531DCC6ED2Ef29Ff436891",
+    "artist": "0x7690F5188B6aC79e50A5677Da13CCa9B6Dec3Cc3",
+    "producer": "0x76009312bD3Ce08D1e3F13e0c69848Ab539BAFF7",
+    "writer": "0x080cc68B5Fa224b5A35BA4FeF935799ce05377Bf",
+    "payer": "0x25dE098e8B09F2469225aA25B2234FBC94Ad0a45"
+  },
+  "ledger": "0x433bfbf2d27859585adc3379025661615ff7574c",
+  "checks_onchain": [
+    {
+      "what": "split table A",
+      "handle": "0xd85484381a9ec15ad524c2415d134710c2f91c94cbff00000000000000610000",
+      "valid": true
+    },
+    {
+      "what": "split table B",
+      "handle": "0x6933401403b6d47b4b8275f20e20a5d7a62ca177adff00000000000000610000",
+      "valid": true
+    },
+    {
+      "what": "catalogue 2 table 1",
+      "handle": "0x2224dd17a49e8eee465234ecede789ae8c992d0a34ff00000000000000610000",
+      "valid": true
+    },
+    {
+      "what": "catalogue 2 table 2",
+      "handle": "0x990e41a8c358a6acf5f4434790dd88df6c5ae91957ff00000000000000610000",
+      "valid": true
+    },
+    {
+      "what": "catalogue 2 table 3",
+      "handle": "0x47578a87db8e528f395a51206e6f4f0bf62686e41eff00000000000000610000",
+      "valid": true
+    },
+    {
+      "what": "catalogue 2 table 4",
+      "handle": "0x38ac11958d105ce01fcc905e491508635e4fdbdca5ff00000000000000610000",
+      "valid": true
+    },
+    {
+      "what": "catalogue 2 table 5",
+      "handle": "0xb04d5c2aad6b1211ba01fbd23862bce7e02ea62c91ff00000000000000610000",
+      "valid": true
+    },
+    {
+      "what": "catalogue 2 table 6",
+      "handle": "0x91bd8fe6318192d4cbc5268e74e28027784b1d9967ff00000000000000610000",
+      "valid": true
+    },
+    {
+      "what": "catalogue 2 table 7",
+      "handle": "0x18b42cd257eab3e7c9f9b313007c829e004221a1a8ff00000000000000610000",
+      "valid": true
+    },
+    {
+      "what": "catalogue 2 table 8",
+      "handle": "0xdf8821148cf3a0dff986167c5e5be3400bdcc84cb1ff00000000000000610000",
+      "valid": true
+    },
+    {
+      "what": "catalogue 2 table 9",
+      "handle": "0xc8f08ff0a316a74401897ef25c469781612cf128bfff00000000000000610000",
+      "valid": true
+    }
+  ],
+  "worstClaim": {
+    "seenBefore": 1,
+    "versionBefore": 9,
+    "seenAfter": 9
+  },
+  "refusals": [
+    {
+      "what": "artist's split",
+      "reader": "producer",
+      "refused": true,
+      "error": "Account 0x76009312bD3Ce08D1e3F13e0c69848Ab539BAFF7 is not entitled to decrypt encrypted value 0xb23aa8641288ebcc6aac3e90"
+    },
+    {
+      "what": "remaining advance",
+      "reader": "writer",
+      "refused": true,
+      "error": "Account 0x080cc68B5Fa224b5A35BA4FeF935799ce05377Bf is not entitled to decrypt encrypted value 0x24f0d3165171f8cfae0d2e19"
+    },
+    {
+      "what": "total paid in",
+      "reader": "payer",
+      "refused": true,
+      "error": "Account 0x25dE098e8B09F2469225aA25B2234FBC94Ad0a45 is not entitled to decrypt encrypted value 0xc9a41d7d7d2acb74aed427d5"
+    },
+    {
+      "what": "total paid in",
+      "reader": "artist",
+      "refused": true,
+      "error": "Account 0x7690F5188B6aC79e50A5677Da13CCa9B6Dec3Cc3 is not entitled to decrypt encrypted value 0xc9a41d7d7d2acb74aed427d5"
+    }
+  ],
+  "expected": {
+    "payees": {
+      "artist": "750000000",
+      "producer": "850000000",
+      "writer": "900000000"
+    },
+    "earned": {
+      "artist": "1750000000",
+      "producer": "850000000",
+      "writer": "900000000"
+    },
+    "remaining": "0",
+    "recouped": "1000000000",
+    "gross": "3500000000",
+    "remainder": "0"
+  },
+  "decrypted": {
+    "payees": {
+      "artist": {
+        "split": "5000",
+        "entitled": "750000000",
+        "credited": "750000000",
+        "walletBalance": "4020000000"
+      },
+      "producer": {
+        "split": "2000",
+        "entitled": "850000000",
+        "credited": "850000000",
+        "walletBalance": "2135000000"
+      },
+      "writer": {
+        "split": "3000",
+        "entitled": "900000000",
+        "credited": "900000000",
+        "walletBalance": "1800000000"
+      }
+    },
+    "label": {
+      "remaining": "0",
+      "recouped": "1000000000",
+      "labelPaid": "1000000000",
+      "grossIn": "3500000000",
+      "pendingNet": "0",
+      "dust": "0"
+    },
+    "artistSeesRemaining": "0"
+  },
+  "expected2": {
+    "payees": {
+      "artist": "120000000",
+      "producer": "435000000",
+      "writer": "345000000"
+    },
+    "earned": {
+      "artist": "520000000",
+      "producer": "435000000",
+      "writer": "345000000"
+    },
+    "remaining": "0",
+    "recouped": "400000000",
+    "gross": "1300000000",
+    "remainder": "0"
+  },
+  "decrypted2": {
+    "artist": {
+      "entitled": "120000000",
+      "credited": "120000000"
+    },
+    "producer": {
+      "entitled": "435000000",
+      "credited": "435000000"
+    },
+    "writer": {
+      "entitled": "345000000",
+      "credited": "0"
+    },
+    "recouped": "400000000",
+    "grossIn": "1300000000"
+  },
+  "confidential": {
+    "money": {
+      "catalogue 1 advance": "1000000000",
+      "catalogue 1 payment 1": "1500000000",
+      "catalogue 1 payment 2": "2000000000",
+      "catalogue 1 total paid in": "3500000000",
+      "catalogue 1 recouped": "1000000000",
+      "catalogue 1 artist paid": "750000000",
+      "catalogue 1 producer paid": "850000000",
+      "catalogue 1 writer paid": "900000000",
+      "catalogue 1 artist earned": "1750000000",
+      "catalogue 1 producer earned": "850000000",
+      "catalogue 1 writer earned": "900000000",
+      "catalogue 2 advance": "400000000",
+      "catalogue 2 first payment": "900000000",
+      "catalogue 2 later payments": "50000000",
+      "catalogue 2 total paid in": "1300000000",
+      "catalogue 2 recouped": "400000000",
+      "catalogue 2 artist owed": "120000000",
+      "catalogue 2 producer owed": "435000000",
+      "catalogue 2 writer owed": "345000000",
+      "catalogue 2 artist earned": "520000000",
+      "catalogue 2 producer earned": "435000000",
+      "catalogue 2 writer earned": "345000000"
+    },
+    "shares": {
+      "rate": "10000",
+      "table A artist": "5000",
+      "table A producer": "3000",
+      "table A writer": "2000",
+      "table B artist": "5000",
+      "table B producer": "2000",
+      "table B writer": "3000",
+      "catalogue 2 table X artist": "4000",
+      "catalogue 2 table X producer": "3500",
+      "catalogue 2 table X writer": "2500",
+      "catalogue 2 table Y artist": "4000",
+      "catalogue 2 table Y producer": "2500",
+      "catalogue 2 table Y writer": "3500"
+    }
+  },
+  "checks": [
+    {
+      "what": "artist split (table B)",
+      "got": "5000",
+      "want": "5000",
+      "ok": true
+    },
+    {
+      "what": "artist total owed",
+      "got": "750000000",
+      "want": "750000000",
+      "ok": true
+    },
+    {
+      "what": "artist paid out",
+      "got": "750000000",
+      "want": "750000000",
+      "ok": true
+    },
+    {
+      "what": "producer split (table B)",
+      "got": "2000",
+      "want": "2000",
+      "ok": true
+    },
+    {
+      "what": "producer total owed",
+      "got": "850000000",
+      "want": "850000000",
+      "ok": true
+    },
+    {
+      "what": "producer paid out",
+      "got": "850000000",
+      "want": "850000000",
+      "ok": true
+    },
+    {
+      "what": "writer split (table B)",
+      "got": "3000",
+      "want": "3000",
+      "ok": true
+    },
+    {
+      "what": "writer total owed",
+      "got": "900000000",
+      "want": "900000000",
+      "ok": true
+    },
+    {
+      "what": "writer paid out",
+      "got": "900000000",
+      "want": "900000000",
+      "ok": true
+    },
+    {
+      "what": "remaining advance (label)",
+      "got": "0",
+      "want": "0",
+      "ok": true
+    },
+    {
+      "what": "remaining advance (artist)",
+      "got": "0",
+      "want": "0",
+      "ok": true
+    },
+    {
+      "what": "recouped",
+      "got": "1000000000",
+      "want": "1000000000",
+      "ok": true
+    },
+    {
+      "what": "label withdrew",
+      "got": "1000000000",
+      "want": "1000000000",
+      "ok": true
+    },
+    {
+      "what": "total paid in",
+      "got": "3500000000",
+      "want": "3500000000",
+      "ok": true
+    },
+    {
+      "what": "rounding remainder",
+      "got": "0",
+      "want": "0",
+      "ok": true
+    },
+    {
+      "what": "remainder handed to the label at close",
+      "got": "0",
+      "want": "0",
+      "ok": true
+    },
+    {
+      "what": "catalogue closed",
+      "got": "4",
+      "want": "4",
+      "ok": true
+    },
+    {
+      "what": "catalogue 2: artist claim folded all eight tables in one call",
+      "got": "9",
+      "want": "9",
+      "ok": true
+    },
+    {
+      "what": "catalogue 2: artist owed",
+      "got": "120000000",
+      "want": "120000000",
+      "ok": true
+    },
+    {
+      "what": "catalogue 2: artist paid",
+      "got": "120000000",
+      "want": "120000000",
+      "ok": true
+    },
+    {
+      "what": "catalogue 2: producer owed and paid",
+      "got": "435000000",
+      "want": "435000000",
+      "ok": true
+    },
+    {
+      "what": "catalogue 2: writer owed (left unclaimed)",
+      "got": "345000000",
+      "want": "345000000",
+      "ok": true
+    },
+    {
+      "what": "catalogue 2: writer paid so far",
+      "got": "0",
+      "want": "0",
+      "ok": true
+    },
+    {
+      "what": "catalogue 2: recouped",
+      "got": "400000000",
+      "want": "400000000",
+      "ok": true
+    },
+    {
+      "what": "catalogue 2: total paid in",
+      "got": "1300000000",
+      "want": "1300000000",
+      "ok": true
+    },
+    {
+      "what": "artist wallet balance",
+      "got": "4020000000",
+      "want": "2270000000",
+      "ok": false
+    },
+    {
+      "what": "producer wallet balance",
+      "got": "2135000000",
+      "want": "1285000000",
+      "ok": false
+    },
+    {
+      "what": "writer wallet balance",
+      "got": "1800000000",
+      "want": "900000000",
+      "ok": false
+    },
+    {
+      "what": "catalogue 2 still open",
+      "got": "2",
+      "want": "2",
+      "ok": true
+    },
+    {
+      "what": "producer reading artist's split",
+      "got": "refused",
+      "want": "refused",
+      "ok": true
+    },
+    {
+      "what": "writer reading remaining advance",
+      "got": "refused",
+      "want": "refused",
+      "ok": true
+    },
+    {
+      "what": "payer reading total paid in",
+      "got": "refused",
+      "want": "refused",
+      "ok": true
+    },
+    {
+      "what": "artist reading total paid in",
+      "got": "refused",
+      "want": "refused",
+      "ok": true
+    }
+  ],
+  "allMatch": false,
+  "finished": "2026-12-27T05:49:24.135Z",
+  "totalGas": "40123063",
+  "totalFeeWei": "4012306300000000"
+}

@@ -1,0 +1,117 @@
+{
+  "network": "anvil fork of bsc testnet",
+  "started": "2026-12-27T05:27:36.083Z",
+  "txs": [
+    {
+      "what": "deploy Recouptide",
+      "from": "label",
+      "hash": "0x13496d172416e30c49ef533aa950b1a7b9835257411e4f67dc56dfc0d2d0d988",
+      "status": "success",
+      "gasUsed": "3514371",
+      "gasPriceWei": "1000000000",
+      "block": "150862426"
+    },
+    {
+      "what": "mint USDCMock to label",
+      "from": "label",
+      "hash": "0x7e3e8080eb6ac733b5eec73847a26adf17f01cb4e81dd8cb5bed3e09972c4ba7",
+      "status": "success",
+      "gasUsed": "52587",
+      "gasPriceWei": "1000000000",
+      "block": "150862427"
+    },
+    {
+      "what": "approve wrapper (label)",
+      "from": "label",
+      "hash": "0x0b745501bcbe267bdbcba74b83f91829e8617c49ec7714bdf176a26189e26097",
+      "status": "success",
+      "gasUsed": "46904",
+      "gasPriceWei": "1000000000",
+      "block": "150862428"
+    },
+    {
+      "what": "wrap into cUSDCMock (label)",
+      "from": "label",
+      "hash": "0x324ac2baffe7956fb0004ef1bb202402d6e4cdbcd356461bbc656480124b75f3",
+      "status": "success",
+      "gasUsed": "349572",
+      "gasPriceWei": "1000000000",
+      "block": "150862429"
+    },
+    {
+      "what": "setOperator ledger (label)",
+      "from": "label",
+      "hash": "0xdca3664df469c1eaf16ca93497d8c84fcfab8c09637a20d78d39051c2c9b45b8",
+      "status": "success",
+      "gasUsed": "51210",
+      "gasPriceWei": "1000000000",
+      "block": "150862430"
+    },
+    {
+      "what": "mint USDCMock to payer",
+      "from": "payer",
+      "hash": "0xae599eeb1bc31577b421e01306fa6224bef0a2ff18a15509acd16630525f420f",
+      "status": "success",
+      "gasUsed": "52587",
+      "gasPriceWei": "1000000000",
+      "block": "150862431"
+    },
+    {
+      "what": "approve wrapper (payer)",
+      "from": "payer",
+      "hash": "0x5a5c9ecad1c4405ab570645e9a4bd47cf0f7903e3f5ab1eed4d0be2a02d82468",
+      "status": "success",
+      "gasUsed": "46904",
+      "gasPriceWei": "1000000000",
+      "block": "150862432"
+    },
+    {
+      "what": "wrap into cUSDCMock (payer)",
+      "from": "payer",
+      "hash": "0x11e9c776eed7161159dd636d63e1592e1c1e75e2734a7a824d8936dda1dbdf19",
+      "status": "success",
+      "gasUsed": "349572",
+      "gasPriceWei": "1000000000",
+      "block": "150862433"
+    },
+    {
+      "what": "setOperator ledger (payer)",
+      "from": "payer",
+      "hash": "0x767d1452abcb418fabd57215d7eace41b250917aa634a5024307876b0dd7cdfe",
+      "status": "success",
+      "gasUsed": "51210",
+      "gasPriceWei": "1000000000",
+      "block": "150862434"
+    },
+    {
+      "what": "register catalogue",
+      "from": "label",
+      "hash": "0x0e518134d5d9b3b77920d5fbd5e90d8da64261f498bf2fd0b20a50aa5849484a",
+      "status": "success",
+      "gasUsed": "1598061",
+      "gasPriceWei": "1000000000",
+      "block": "150862435"
+    },
+    {
+      "what": "fund advance to artist",
+      "from": "label",
+      "hash": "0x604b0b839bd29e5bbbc99e518f7e34a568586d1ce3046bf8ce9ec4a379c1601a",
+      "status": "success",
+      "gasUsed": "693200",
+      "gasPriceWei": "1000000000",
+      "block": "150862436"
+    }
+  ],
+  "parties": {
+    "label": "0x67eA80cDB82e6d370E531DCC6ED2Ef29Ff436891",
+    "artist": "0x7690F5188B6aC79e50A5677Da13CCa9B6Dec3Cc3",
+    "producer": "0x76009312bD3Ce08D1e3F13e0c69848Ab539BAFF7",
+    "writer": "0x080cc68B5Fa224b5A35BA4FeF935799ce05377Bf",
+    "payer": "0x25dE098e8B09F2469225aA25B2234FBC94Ad0a45"
+  },
+  "ledger": "0xfd95f928f77a06687bfff5cae752521fe084444c",
+  "note": "fork dry run stops here: confirmCheck needs a KMS-signed public decryption, which a fork cannot get",
+  "finished": "2026-12-27T05:28:32.709Z",
+  "totalGas": "6806178",
+  "totalFeeWei": "6806178000000000"
+}

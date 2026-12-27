@@ -1,0 +1,10 @@
+mutation	result	first failing tests
+wrong-min	caught	test_paymentsThatStraddleTheAdvance(), test_recoupmentStopsGrowingAtTheBoundInsteadOfWrapping()
+recoup-after-clear	caught	test_addingAPayeeStopsPaymentsUntilRechecked(), test_afterTheAdvanceClearsTheArtistGetsItsWholeShare(), test_artistCanClaimBeforeTheAdvanceAndStillBeRecoupedAfter(), test_badUpdateKeepsEarnedSharesAndBlocksPayments() (+10)
+access-remaining-to-outsider	caught	test_everyPartyDecryptsExactlyWhatTheTableAllows()
+recoup-before-funding	caught	test_lateAdvanceRecoupsOnlyLaterEarnings()
+rate-not-scaled	caught	test_artistLearnsEachPaymentWhileRecouping(), test_labelCannotWithdrawRecoupedTwice(), test_lateAdvanceRecoupsOnlyLaterEarnings(), test_partialRateRecoupsThatShareOfTheArtistsEarnings() (+8)
+intermediate-grant	caught	test_everyGrantTheLedgerMadeIsInTheTable()
+recoup-bound-dropped	caught	test_recoupmentStopsGrowingAtTheBoundInsteadOfWrapping()
+cancel-restores-first	caught	test_cancelRestoresTheLatestValidTableNotAnOlderOne()
+stuck-keeps-payees	caught	test_replacingAStuckTableRemovesThePayeesItAdded(), test_cost_worstUpdate()
