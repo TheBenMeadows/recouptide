@@ -1,5 +1,7 @@
 # Recouptide
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/TheBenMeadows/recouptide/badge)](https://scorecard.dev/viewer/?uri=github.com/TheBenMeadows/recouptide)
+
 **Royalty splits with an advance, kept on chain without publishing the deal:** every payment is split by encrypted shares, and the artist's share repays an encrypted advance before the artist is paid, on BNB Smart Chain testnet with Zama's FHE.
 
 - **For** independent labels, publishers and distributors who pay several people from one income stream and front advances against it.
